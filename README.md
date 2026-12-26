@@ -1,4 +1,4 @@
-# Alien Breed: Tower Assault (Msdos) <br> █ Reverse Engineering project (native PC port for Windows) Alpha developer-test, latest WIDESCREEN version: A2
+# Alien Breed: Tower Assault (Msdos) <br> █ Reverse Engineering project (native PC port for Windows & ANDROID) BETA-test, latest WIDESCREEN version: ??
 
 https://github.com/user-attachments/assets/10c41c20-2909-4458-9d1e-8b91876646fc
 
