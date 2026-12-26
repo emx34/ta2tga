@@ -1,5 +1,7 @@
 # Alien Breed: Tower Assault (Msdos) <br> █ Reverse Engineering project (native PC port for Windows & ANDROID) BETA-test, latest WIDESCREEN version: ??
 
+<img width="1280" height="720" alt="AlienAndroidAPK" src="https://github.com/user-attachments/assets/7be08504-c859-4991-be82-304173bbf832" />
+
 https://github.com/user-attachments/assets/10c41c20-2909-4458-9d1e-8b91876646fc
 
 # █ Code development and bugfixes continue.. a lot of updates & a lot of bugfixes need to be done, there is a lot of work.. it will take time
